@@ -49,7 +49,7 @@
         <ProjectReference Include="../../../soenneker.cloudflare.nuget.httpclients/src/Soenneker.Cloudflare.NuGet.HttpClients/Soenneker.Cloudflare.NuGet.HttpClients.csproj" Condition="Exists('../../../soenneker.cloudflare.nuget.httpclients/src/Soenneker.Cloudflare.NuGet.HttpClients/Soenneker.Cloudflare.NuGet.HttpClients.csproj')" />
         <PackageReference Include="Soenneker.Cloudflare.NuGet.HttpClients" Version="11.0.31" Condition="!Exists('../../../soenneker.cloudflare.nuget.httpclients/src/Soenneker.Cloudflare.NuGet.HttpClients/Soenneker.Cloudflare.NuGet.HttpClients.csproj')" />
         <ProjectReference Include="../../../soenneker.cloudflare.nuget.openapiclient/src/Soenneker.Cloudflare.NuGet.OpenApiClient/Soenneker.Cloudflare.NuGet.OpenApiClient.csproj" Condition="Exists('../../../soenneker.cloudflare.nuget.openapiclient/src/Soenneker.Cloudflare.NuGet.OpenApiClient/Soenneker.Cloudflare.NuGet.OpenApiClient.csproj')" />
-        <PackageReference Include="Soenneker.Cloudflare.NuGet.OpenApiClient" Version="11.0.7" Condition="!Exists('../../../soenneker.cloudflare.nuget.openapiclient/src/Soenneker.Cloudflare.NuGet.OpenApiClient/Soenneker.Cloudflare.NuGet.OpenApiClient.csproj')" />
+        <PackageReference Include="Soenneker.Cloudflare.NuGet.OpenApiClient" Version="11.0.8" Condition="!Exists('../../../soenneker.cloudflare.nuget.openapiclient/src/Soenneker.Cloudflare.NuGet.OpenApiClient/Soenneker.Cloudflare.NuGet.OpenApiClient.csproj')" />
         <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.908" />
     </ItemGroup>
 </Project>
