@@ -17,9 +17,10 @@ public sealed class CloudflareNuGetOpenApiClientUtil : ICloudflareNuGetOpenApiCl
 
     public CloudflareNuGetOpenApiClientUtil(ICloudflareNuGetOpenApiHttpClient httpClientUtil, IConfiguration configuration)
     {
-        _client = new AsyncSingleton<CloudflareNuGetOpenApiClient>(async token =>
+        _client = new AsyncSingleton<CloudflareNuGetOpenApiClient>(httpClientUtil, static async (state, token) =>
         {
-            HttpClient httpClient = await httpClientUtil.Get(token).NoSync();
+            var clientProvider = (ICloudflareNuGetOpenApiHttpClient)state;
+            HttpClient httpClient = await clientProvider.Get(token).NoSync();
 
             // Credentials are attached only by the configured HTTP client; avoid a second authentication provider.
             var requestAdapter = new HttpClientRequestAdapter(new Microsoft.Kiota.Abstractions.Authentication.AnonymousAuthenticationProvider(),
